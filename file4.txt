@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 File edited by Dev2
+=======
+added another line dev3 
+>>>>>>> dd6d0a07fa0e2eee8dfa297e18ec40e7c4da6cd6
